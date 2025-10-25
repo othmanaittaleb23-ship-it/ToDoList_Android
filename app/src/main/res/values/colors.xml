@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#9E0404</color>
+    <color name="green">#06A60B</color>
+    
+    <!-- Light theme colors -->
+    <color name="light_background">#FFFFFF</color>
+    <color name="light_surface">#F5F5F5</color>
+    <color name="light_primary">#06A60B</color>
+    <color name="light_primary_dark">#067E09</color>
+    <color name="light_text_primary">#212121</color>
+    <color name="light_text_secondary">#757575</color>
+    
+    <!-- Dark theme colors -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="dark_primary">#4CAF50</color>
+    <color name="dark_primary_dark">#388E3C</color>
+    <color name="dark_text_primary">#FFFFFF</color>
+    <color name="dark_text_secondary">#B3B3B3</color>
+    
+    <!-- Category colors -->
+    <color name="category_work">#FF6B6B</color>
+    <color name="category_personal">#4ECDC4</color>
+    <color name="category_shopping">#45B7D1</color>
+    <color name="category_health">#96CEB4</color>
+    <color name="category_general">#FFEAA7</color>
+</resources>
